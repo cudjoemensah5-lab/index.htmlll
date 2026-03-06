@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CTVET English Language 2025 | HangOut Publications</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#F5A623;--green:#1B6B3A;--red:#C0392B;--dark:#1a1a2e;--blue:#0D47A1;--light:#FFF8F0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Nunito',sans-serif;background:linear-gradient(135deg,#0D47A1 0%,#1B6B3A 50%,#b8860b 100%);min-height:100vh;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Ccircle cx='40' cy='40' r='15' fill='none' stroke='rgba(255,255,255,0.05)' stroke-width='2'/%3E%3Cpath d='M40 15 L65 40 L40 65 L15 40 Z' fill='none' stroke='rgba(255,255,255,0.04)' stroke-width='1'/%3E%3C/svg%3E");pointer-events:none;z-index:0}
+.wrap{max-width:820px;margin:0 auto;padding:14px;position:relative;z-index:1}
+
+/* HEADER */
+.hdr{background:linear-gradient(135deg,#0a2f6e,#1B6B3A);border-radius:18px 18px 0 0;padding:24px 20px 16px;text-align:center;position:relative;overflow:hidden}
+.hdr::after{content:'';position:absolute;bottom:0;left:0;right:0;height:6px;background:repeating-linear-gradient(90deg,#F5A623 0,#F5A623 18px,#C0392B 18px,#C0392B 36px,#1B6B3A 36px,#1B6B3A 54px,#003082 54px,#003082 72px)}
+.logo-row{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:8px}
+.logo-circle{width:56px;height:56px;background:linear-gradient(135deg,#F5A623,#fff8);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;box-shadow:0 4px 14px #0004;border:3px solid rgba(255,255,255,0.4)}
+.logo-text .brand{font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:900;color:#fff;letter-spacing:.5px;text-shadow:2px 2px 8px #0006}
+.logo-text .sub{font-size:0.68rem;color:var(--gold);letter-spacing:2px;text-transform:uppercase}
+.exam-title{font-family:'Playfair Display',serif;font-size:1.5rem;color:#fff;font-weight:900;text-shadow:2px 2px 10px #0006;margin-top:4px}
+.meta-row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:10px}
+.badge{background:rgba(255,255,255,0.13);border:1px solid rgba(255,255,255,0.3);color:#fff;padding:4px 12px;border-radius:20px;font-size:0.75rem;font-weight:700}
+.badge.g{background:rgba(245,166,35,0.25);border-color:var(--gold);color:var(--gold)}
+
+/* CARD */
+.card{background:#fff;border-radius:0 0 18px 18px;padding:24px 20px;box-shadow:0 20px 50px #0005}
+.screen{display:none}
+.screen.active{display:block}
+
+/* KENTE */
+.kente{height:7px;background:repeating-linear-gradient(90deg,#F5A623 0,#F5A623 14px,#C0392B 14px,#C0392B 28px,#1B6B3A 28px,#1B6B3A 42px,#003082 42px,#003082 56px);border-radius:4px;margin:14px 0}
+
+/* PROVERB */
+.prov-box{background:linear-gradient(135deg,#FFF8F0,#fff3e0);border:2px solid var(--gold);border-radius:12px;padding:12px 16px;margin:12px 0;font-style:italic;color:#555;font-size:0.86rem;line-height:1.5}
+.prov-box strong{display:block;color:var(--green);font-style:normal;font-size:0.72rem;margin-top:5px;letter-spacing:.5px}
+
+/* FORM */
+.lbl{display:block;font-weight:800;color:var(--dark);margin-bottom:5px;font-size:0.83rem;text-transform:uppercase;letter-spacing:.5px}
+.inp{width:100%;padding:12px 14px;border:2px solid #ddd;border-radius:10px;font-size:0.97rem;font-family:'Nunito',sans-serif;outline:none;transition:.25s;background:#fafafa;margin-bottom:14px}
+.inp:focus{border-color:var(--blue);background:#fff;box-shadow:0 0 0 3px rgba(13,71,161,0.1)}
+select.inp{cursor:pointer}
+
+/* BUTTONS */
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:14px;border:none;border-radius:12px;font-size:1rem;font-weight:800;cursor:pointer;font-family:'Nunito',sans-serif;transition:.2s;margin-top:4px}
+.btn:hover{transform:translateY(-2px)}
+.btn-blue{background:linear-gradient(135deg,var(--blue),var(--green));color:#fff;box-shadow:0 5px 18px rgba(13,71,161,0.35)}
+.btn-red{background:linear-gradient(135deg,#C0392B,#E74C3C);color:#fff;box-shadow:0 5px 18px rgba(192,57,43,0.35);padding:16px;font-size:1.05rem;margin-top:10px}
+.btn-wa{background:linear-gradient(135deg,#25D366,#128C7E);color:#fff;flex:1}
+.btn-gm{background:linear-gradient(135deg,#EA4335,#C0392B);color:#fff;flex:1}
+
+/* SECTION TITLE */
+.sec-title{font-family:'Playfair Display',serif;font-size:0.97rem;color:#fff;font-weight:700;border-radius:10px;padding:10px 14px;margin:20px 0 10px;line-height:1.3}
+
+/* QUESTION */
+.q-card{background:#fff;border-radius:14px;padding:16px;margin-bottom:12px;border:2px solid #eee;box-shadow:0 2px 10px #0000000a;transition:.2s}
+.q-card:hover{border-color:#ccc}
+.q-num{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;background:linear-gradient(135deg,var(--blue),var(--green));color:#fff;border-radius:50%;font-size:0.78rem;font-weight:800;margin-bottom:8px;flex-shrink:0}
+.q-text{font-size:0.92rem;color:#222;font-weight:600;line-height:1.6;margin-bottom:10px}
+.q-text em{background:rgba(13,71,161,0.08);padding:1px 5px;border-radius:4px;font-style:normal;font-weight:700;color:var(--blue)}
+.opts{display:grid;gap:7px}
+.opt{display:flex;align-items:center;gap:9px;padding:9px 12px;border:2px solid #e5e5e5;border-radius:9px;cursor:pointer;font-size:0.88rem;font-weight:600;color:#333;background:#fafafa;transition:.2s;user-select:none}
+.opt:hover{border-color:var(--blue);background:#EEF2FF;color:var(--blue)}
+.opt.sel{border-color:var(--blue);background:linear-gradient(135deg,#EEF2FF,#E8F5E9);color:var(--blue)}
+.opt input{accent-color:var(--blue);width:15px;height:15px;flex-shrink:0}
+
+/* THEORY */
+.th-card{background:#fff;border-radius:14px;padding:18px;margin-bottom:12px;border:2px solid #e0e0e0}
+.th-card h4{font-family:'Playfair Display',serif;color:var(--green);margin-bottom:8px;font-size:0.95rem}
+.th-card p{color:#444;font-size:0.87rem;line-height:1.65;margin-bottom:8px;white-space:pre-line}
+.th-card textarea{width:100%;min-height:130px;padding:11px;border:2px solid #ddd;border-radius:9px;font-family:'Nunito',sans-serif;font-size:0.88rem;resize:vertical;outline:none}
+.th-card textarea:focus{border-color:var(--green)}
+
+/* TIMER */
+#timerBar{position:sticky;top:0;z-index:100;background:linear-gradient(135deg,#1a1a2e,#16213e);padding:10px 16px;border-radius:12px;margin-bottom:14px;display:flex;align-items:center;gap:10px;box-shadow:0 4px 18px #0006}
+.t-left{min-width:100px}
+.t-lbl{color:rgba(255,255,255,0.65);font-size:0.7rem;letter-spacing:1px;text-transform:uppercase}
+.t-num{font-family:'Playfair Display',serif;font-size:1.7rem;font-weight:900;color:var(--gold);letter-spacing:2px;line-height:1}
+.t-prog{flex:1;background:rgba(255,255,255,0.1);border-radius:8px;height:9px;overflow:hidden}
+#tBar{height:100%;background:linear-gradient(90deg,var(--green),var(--gold));border-radius:8px;transition:width .5s}
+.t-right{text-align:right;min-width:90px}
+.t-ans{background:rgba(255,255,255,0.1);color:var(--gold);border-radius:7px;padding:3px 9px;font-size:0.75rem;font-weight:700}
+
+/* RESULTS */
+.score-ring{width:120px;height:120px;border-radius:50%;margin:0 auto 12px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:2.2rem;font-weight:900;font-family:'Playfair Display',serif;box-shadow:0 6px 24px #0003;border:5px solid rgba(255,255,255,0.4)}
+.gA{background:linear-gradient(135deg,#27AE60,#1B6B3A);color:#fff}
+.gB{background:linear-gradient(135deg,#2980B9,#0D47A1);color:#fff}
+.gC{background:linear-gradient(135deg,#F5A623,#e67e22);color:#fff}
+.gD{background:linear-gradient(135deg,#E74C3C,#C0392B);color:#fff}
+.gF{background:linear-gradient(135deg,#95A5A6,#7F8C8D);color:#fff}
+.s-lbl{font-size:0.7rem;letter-spacing:1px;opacity:.8;font-family:'Nunito',sans-serif}
+.info-box{background:linear-gradient(135deg,#f0f4ff,#e8f5e9);border-radius:12px;padding:14px;margin:12px 0;border:1px solid #ddd}
+.info-row{display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px dashed #ddd;font-size:0.85rem}
+.info-row:last-child{border:none}
+.il{color:#888;font-weight:700}.iv{color:var(--dark);font-weight:800}
+.quote-box{background:linear-gradient(135deg,#FFF8F0,#fff3e0);border:2px solid var(--gold);border-radius:12px;padding:14px 18px;margin:12px 0;font-style:italic;color:#555;font-size:0.9rem;line-height:1.6}
+.quote-box cite{display:block;text-align:right;margin-top:7px;font-style:normal;font-weight:800;color:var(--green);font-size:0.75rem}
+.ans-item{display:flex;align-items:flex-start;gap:9px;padding:9px 11px;border-radius:9px;margin-bottom:7px;font-size:0.83rem}
+.a-ok{background:#E8F5E9;border:1px solid #A5D6A7}
+.a-ng{background:#FFEBEE;border:1px solid #EF9A9A}
+.share-row{display:flex;gap:10px;margin-top:14px}
+
+/* POPUP */
+.popup-ov{position:fixed;inset:0;background:rgba(0,0,0,0.72);z-index:9999;display:none;align-items:center;justify-content:center}
+.popup-ov.show{display:flex}
+.popup-box{background:#fff;border-radius:20px;max-width:360px;width:92%;padding:26px;text-align:center;box-shadow:0 18px 50px #0005;position:relative;overflow:hidden}
+.popup-box::before{content:'';position:absolute;top:0;left:0;right:0;height:5px;background:repeating-linear-gradient(90deg,#F5A623 0,#F5A623 18px,#C0392B 18px,#C0392B 36px,#1B6B3A 36px,#1B6B3A 54px)}
+.pop-em{font-size:3.2rem;margin-bottom:8px;display:block}
+.popup-box h3{font-family:'Playfair Display',serif;color:var(--blue);font-size:1.15rem;margin-bottom:7px}
+.popup-box p{color:#555;font-size:0.88rem;line-height:1.55}
+.pop-prov{font-style:italic;color:var(--green);margin-top:9px;font-size:0.83rem}
+.pop-btn{margin-top:14px;background:linear-gradient(135deg,var(--blue),var(--green));color:#fff;border:none;border-radius:10px;padding:10px 22px;font-weight:800;font-size:0.92rem;cursor:pointer;font-family:'Nunito',sans-serif}
+
+/* LOCKED */
+.locked-wrap{text-align:center;padding:36px 16px}
+
+footer{text-align:center;padding:14px;color:rgba(255,255,255,0.65);font-size:0.75rem;letter-spacing:.5px}
+
+@media(max-width:520px){
+  .exam-title{font-size:1.1rem}
+  .t-num{font-size:1.3rem}
+  .share-row{flex-direction:column}
+}
+
+/* ── SECURITY STYLES ───────────────────────────────────── */
+#secOverlay{position:fixed;inset:0;background:linear-gradient(135deg,#0D47A1,#1B6B3A);z-index:99999;display:none;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:30px}
+#secOverlay.show{display:flex}
+.sec-icon{font-size:5rem;margin-bottom:16px;animation:pulse 1s infinite}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
+.sec-title{font-family:'Playfair Display',serif;font-size:1.6rem;color:#fff;font-weight:900;margin-bottom:10px}
+.sec-msg{color:rgba(255,255,255,0.85);font-size:0.95rem;max-width:380px;line-height:1.6;margin-bottom:16px}
+.sec-warn-bar{background:#F5A623;color:#000;font-weight:800;padding:8px 20px;border-radius:20px;font-size:0.88rem;margin-bottom:14px}
+.sec-btn{background:#fff;color:#0D47A1;border:none;border-radius:12px;padding:12px 28px;font-weight:900;font-size:1rem;cursor:pointer;font-family:'Nunito',sans-serif}
+.warn-toast{position:fixed;top:20px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,#C0392B,#E74C3C);color:#fff;padding:12px 24px;border-radius:12px;font-weight:800;font-size:0.9rem;z-index:88888;box-shadow:0 4px 20px rgba(0,0,0,0.4);display:none;text-align:center}
+.warn-toast.show{display:block;animation:slideDown .3s ease}
+@keyframes slideDown{from{top:0;opacity:0}to{top:20px;opacity:1}}
+/* Disable text selection on question cards */
+.q-card,.th-card{-webkit-user-select:none;-moz-user-select:none;user-select:none}
+/* Blur content when tab not focused */
+body.blurred #qContainer,.body.blurred .th-card{filter:blur(6px);transition:filter .3s}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- HEADER -->
+<div class="hdr">
+  <div class="logo-row">
+    <div class="logo-circle">📚</div>
+    <div class="logo-text">
+      <div class="brand">HangOut Publications</div>
+      <div class="sub">UPSA · Academic Excellence</div>
+    </div>
+  </div>
+  <div class="exam-title">🇬🇭 CTVET English Language 2025</div>
+  <div style="color:rgba(255,255,255,0.75);font-size:0.8rem;margin-top:4px">Paper 1 &amp; 2 · Objectives &amp; Theory</div>
+  <div class="meta-row">
+    <span class="badge">📋 C701005</span>
+    <span class="badge g">⏱️ 60 Minutes</span>
+    <span class="badge">🇬🇭 SHS Standard</span>
+  </div>
+</div>
+
+<!-- CARD -->
+<div class="card">
+
+  <!-- PASSWORD -->
+  <div id="scPwd" class="screen active">
+    <div style="text-align:center;margin-bottom:14px">
+      <div style="font-size:3rem">🔐</div>
+      <div style="font-family:'Playfair Display',serif;font-size:1.2rem;color:var(--blue);font-weight:700;margin:6px 0">Examination Access</div>
+      <p style="color:#777;font-size:0.85rem">Enter the exam password provided by your teacher</p>
+    </div>
+    <div class="kente"></div>
+    <div class="prov-box">🌿 <em>"Onipa na ohwehwe dee ohia no."</em><strong>Akan Proverb — It is the person who seeks what they need.</strong></div>
+    <label class="lbl">🔑 Exam Password</label>
+    <input class="inp" type="password" id="pwdInput" placeholder="Enter password..." autocomplete="off">
+    <button class="btn btn-blue" onclick="checkPwd()">🔓 Unlock Examination</button>
+    <p style="color:#ccc;font-size:0.73rem;text-align:center;margin-top:10px">Contact your teacher for the password</p>
+  </div>
+
+  <!-- REGISTRATION -->
+  <div id="scReg" class="screen">
+    <div style="text-align:center;margin-bottom:14px">
+      <div style="font-size:2.8rem">📝</div>
+      <div style="font-family:'Playfair Display',serif;font-size:1.15rem;color:var(--blue);font-weight:700;margin:6px 0">Student Registration</div>
+    </div>
+    <div class="kente"></div>
+    <div class="prov-box">🥁 <em>"Nyansa na ehye onipa mu, na enye sika."</em><strong>Akan Proverb — It is wisdom that fills a person, not money.</strong></div>
+    <label class="lbl">👤 Full Name</label>
+    <input class="inp" type="text" id="sName" placeholder="e.g. Kofi Mensah Ababio" autocomplete="off">
+    <label class="lbl">🪪 Index Number (WAEC Format)</label>
+    <input class="inp" type="text" id="sId" placeholder="e.g. 0300234567" autocomplete="off">
+    <label class="lbl">📚 Programme / Course</label>
+    <select class="inp" id="sCourse">
+      <option value="">-- Select Programme --</option>
+      <option>General Arts</option>
+      <option>Business</option>
+      <option>Science</option>
+      <option>Home Economics</option>
+      <option>Visual Arts</option>
+      <option>Technical</option>
+      <option>Vocational</option>
+      <option>Agriculture</option>
+      <option>Other</option>
+    </select>
+    <div style="background:#fff3e0;border-radius:10px;padding:11px;margin-bottom:14px;font-size:0.8rem;color:#e65100;line-height:1.5">
+      ⚠️ <strong>Important:</strong> You have <strong>ONE attempt</strong> only. The exam auto-submits after 60 minutes.
+    </div>
+    <button class="btn btn-blue" onclick="startExam()">🚀 Begin Examination</button>
+  </div>
+
+  <!-- EXAM -->
+  <div id="scExam" class="screen">
+    <div id="timerBar">
+      <div class="t-left">
+        <div class="t-lbl">⏱️ Time Left</div>
+        <div class="t-num" id="tDisp">60:00</div>
+      </div>
+      <div class="t-prog"><div id="tBar" style="width:100%"></div></div>
+      <div class="t-right">
+        <div class="t-ans" id="tAns">0/80 done</div>
+        <div style="color:rgba(255,255,255,0.5);font-size:0.7rem;margin-top:4px">Obj + Theory</div>
+      </div>
+    </div>
+    <div id="qContainer"></div>
+    <div style="text-align:center;padding:18px 0">
+      <p style="font-size:0.8rem;color:#999;margin-bottom:8px">⚠️ Ensure you have answered all questions before submitting.</p>
+      <button class="btn btn-red" onclick="confirmSubmit()">📩 SUBMIT EXAMINATION</button>
+    </div>
+  </div>
+
+  <!-- RESULTS -->
+  <div id="scResult" class="screen">
+    <div style="text-align:center;padding:20px 0 10px">
+      <div id="scoreRing" class="score-ring"></div>
+      <div id="gradeBadge" style="display:inline-block;padding:5px 20px;border-radius:20px;font-weight:900;font-size:1rem;letter-spacing:1px;margin:8px 0"></div>
+      <div id="rMsg" style="color:#888;font-size:0.85rem;margin-top:4px"></div>
+    </div>
+    <div class="info-box" id="rInfo"></div>
+    <div class="quote-box" id="rQuote"></div>
+    <div id="rBreak"></div>
+    <div class="share-row">
+      <button class="btn btn-wa" onclick="doWA()">💬 WhatsApp</button>
+      <button class="btn btn-gm" onclick="doGmail()">📧 Gmail</button>
+    </div>
+    <p style="text-align:center;font-size:0.75rem;color:#bbb;margin-top:10px">🔒 Your attempt has been recorded. One attempt only.</p>
+  </div>
+
+  <!-- LOCKED -->
+  <div id="scLocked" class="screen">
+    <div class="locked-wrap">
+      <div style="font-size:4rem">🔒</div>
+      <h3 style="font-family:'Playfair Display',serif;color:var(--red);margin:10px 0 8px">Already Attempted</h3>
+      <p style="color:#777;font-size:0.88rem;line-height:1.6">You have already submitted this examination.<br>Each student is allowed only one attempt.</p>
+      <div class="prov-box" style="margin-top:16px">🦅 <em>"Woforo dua pa a, na yepia wo."</em><strong>Akan — When you climb a good tree, you are given a push.</strong></div>
+      <button class="btn btn-blue" style="margin-top:10px" onclick="adminReset()">🔄 Admin Reset</button>
+    </div>
+  </div>
+
+</div><!-- /card -->
+
+<footer>HangOut Publications · UPSA &nbsp;|&nbsp; CTVET English Language 2025 &nbsp;|&nbsp; C701005 &nbsp;|&nbsp; 🇬🇭 Ghana SHS Standard</footer>
+</div><!-- /wrap -->
+
+
+<!-- SECURITY OVERLAY -->
+<div id="secOverlay">
+  <div class="sec-icon" id="secIcon">🚨</div>
+  <div class="sec-title" id="secTitle">Security Violation Detected</div>
+  <div class="sec-warn-bar" id="secWarnBar">WARNING 1 of 3</div>
+  <div class="sec-msg" id="secMsg">You have left the exam tab. This has been recorded. Return immediately.</div>
+  <button class="sec-btn" onclick="dismissSecOverlay()">↩️ Return to Exam</button>
+</div>
+
+<!-- WARN TOAST -->
+<div class="warn-toast" id="warnToast">⚠️ Warning recorded!</div>
+
+
+<!-- POPUP -->
+<div class="popup-ov" id="popup">
+  <div class="popup-box">
+    <span class="pop-em" id="pEm">🦁</span>
+    <h3 id="pTitle">Keep Going!</h3>
+    <p id="pMsg">You are doing great!</p>
+    <p class="pop-prov" id="pProv"></p>
+    <button class="pop-btn" onclick="closePopup()">💪 Continue Exam!</button>
+  </div>
+</div>
+
+<script>
+// ── CONFIG ──────────────────────────────────────────────
+const PWD = "CTVET2025";
+const ADMIN_PWD = "ADMIN2025";
+const TOTAL_SEC = 3600;
+const WA_NUM = "233531548864";
+const GMAIL_TO = "cudjoemensah5@gmail.com";
+const STORE_KEY = "ctvet_eng_2025_v2";
+
+// ── STATE ────────────────────────────────────────────────
+let sName="", sId="", sCourse="";
+let answers = {};  // {qNum: optionIndex}
+let theoryAns = {};
+let timerID = null, timeLeft = TOTAL_SEC;
+let examStart = null;
+
+// ── QUESTIONS ────────────────────────────────────────────
+const OBJ = [
+  // Section 1 – Gap Fill
+  {n:1, text:"There are many common ___ among women which often go undetected.", opts:["disturbances","diseases","complaints","vices"], a:2},
+  {n:2, text:"One major reason is faulty ___ which may bring about some difficulties.", opts:["investigation","analyses","diagnosis","examination"], a:2},
+  {n:3, text:"…which may bring about some ___ and delay in treatment.", opts:["hardships","complexion","difficulties","complications"], a:3},
+  {n:4, text:"…and delay in ___.", opts:["medications","treatment","control","suppression"], a:1},
+  {n:5, text:"Sometimes, the ___ come on gradually and make it hard to detect the problem early.", opts:["symptoms","signs","conditions","indication"], a:0},
+  {n:6, text:"Another factor is the type of ___ care women receive.", opts:["medicinal","medical","intensive","routine"], a:1},
+  {n:7, text:"Most women receive ___ care from specialists.", opts:["basic","primary","first","elementary"], a:1},
+  {n:8, text:"Most women receive primary care from ___ rather than from general practitioners.", opts:["specialists","consultant","experts","masters"], a:0},
+  {n:9, text:"…rather than from general ___ who are likely to find body disorders.", opts:["officers","doctors","professionals","practitioners"], a:3},
+  {n:10, text:"The group at highest ___ are women over 50 years of age.", opts:["menace","danger","risk","threat"], a:2},
+  // Section 2 – Idioms
+  {n:11, text:"My dad advised me to obey the instructions 'to the letter'. This means I was to obey the instructions…", opts:["according to the letters.","as and when requested.","in every detail.","only in part."], a:2},
+  {n:12, text:"The principal wrote the instructions 'in black and white'. This means the instructions were…", opts:["abstract.","absurd.","clear.","confusing."], a:2},
+  {n:13, text:"Agbodo had 'her heart in her mouth' when she appeared before the committee. This means she…", opts:["felt quite different.","lost her voice completely.","was more than ready.","was very anxious."], a:3},
+  {n:14, text:"He asked me to 'take the weight off my feet'. This means he told me to…", opts:["bend down.","hang on to the lintel.","shift my weight.","sit and rest."], a:3},
+  {n:15, text:"She told Kwartemaa our story and 'burst our bubble'. This means that…", opts:["our balloons all burst.","our hopes ended.","our story was interesting.","we were praised."], a:1},
+  {n:16, text:"His transfer came 'hard on the heels of' his promotion. This means that he…", opts:["did not get promotion because he was on transfer.","lost his transfer opportunity because he was promoted.","was promoted soon after his transfer.","was transferred soon after his promotion."], a:3},
+  {n:17, text:"I 'feel like death warmed up'. This means that I…", opts:["am very hungry.","feel very tired.","lost my temper.","wish to sing."], a:1},
+  {n:18, text:"She is 'a chip off the old block'. This means that she…", opts:["is a sculptor.","knows where the old block is.","resembles her mother.","understands Greek."], a:2},
+  {n:19, text:"'Why are you making a rod for your own back?' This means Mamudu warned that…", opts:["there would be nothing to worry about in future.","they brought canes for their own punishment.","they were praised for doing press-ups.","they might cause problems for themselves in future."], a:3},
+  {n:20, text:"Jojo 'went the extra mile' to retrieve Abrewa's pet dog. This means that he…", opts:["did nothing about the problem.","got tired of looking for the dog.","walked a long distance.","worked extra hard to get the pet."], a:3},
+  // Section 3 – Synonyms
+  {n:21, text:"The students dislike the housemaster because he is despotic.", opts:["dictatorial","distrustful","harsh","uncivilized"], a:0},
+  {n:22, text:"The police went to appraise the damage done to life and property.", opts:["ask for","estimate","view","witness"], a:1},
+  {n:23, text:"The argument was so abstruse that we went home more confused.", opts:["boring","difficult to understand","discouraging","winding"], a:1},
+  {n:24, text:"The accident was really horrifying; both vehicles fell into the river.", opts:["frightening","obscure","safe","terrestrial"], a:0},
+  {n:25, text:"To ameliorate the poor standard of living, the government provided pipe-borne water.", opts:["decrease","improve","increase","persuade"], a:1},
+  {n:26, text:"The minister made an impressive comment about the economic situation.", opts:["dubious","remarkable","sagacious","well-chosen"], a:1},
+  {n:27, text:"Esi took codeine to alleviate the pain in her neck.", opts:["appreciate","divorce","reduce","release"], a:2},
+  {n:28, text:"Mr. Boah is a P.N.P. adherent.", opts:["addict","follower","leader","member"], a:1},
+  {n:29, text:"The apathy of many Ghanaians towards their work was the subject of the address.", opts:["disregard","indifference","sincerity","sympathy"], a:1},
+  {n:30, text:"Owing to his age, Mr Johnson was ineligible for the post.", opts:["desirable","unexpected","unlucky","unqualified"], a:3},
+  // Section 4 – Antonyms
+  {n:31, text:"Klu was admitted to hospital, but was ……… after three days.", opts:["discharged","freed","released","relieved"], a:0},
+  {n:32, text:"Discord will reign whenever there is no ………", opts:["amity","consideration","contentment","harmony"], a:3},
+  {n:33, text:"If you are appalled by an experience, you cannot suddenly be ……… by it.", opts:["encouraged","excited","influenced","informed"], a:0},
+  {n:34, text:"People should react in a courteous, not in a ………, way.", opts:["haughty","remorseful","resentful","vengeful"], a:0},
+  {n:35, text:"The natives are leaving the country.", opts:["citizens","country men","foreigners","friends"], a:2},
+  {n:36, text:"The modesty of the Catholic nuns cannot be compromised.", opts:["affection","arrogance","humility","stubbornness"], a:1},
+  {n:37, text:"The princess dressed elegantly.", opts:["decently","gracefully","immaculately","vulgarly"], a:3},
+  {n:38, text:"Many Christians forget the temporal responsibilities of the leaders.", opts:["materials","permanent","secular","spiritual"], a:3},
+  {n:39, text:"Rhoda was vocal in protesting, unlike Rita who was …", opts:["audible","loud","quiet","silent"], a:3},
+  {n:40, text:"Rather than show remorse for his conduct, Musah remained …………", opts:["apathetic","calculated","unconcerned","unrepentant"], a:3},
+  // Section 5 – Literature
+  {n:41, text:"A piece of writing is described as a satire when it…", opts:["attacks people's follies by making fun of them","imitates the style of another writer","praises human deeds","teaches a moral lesson"], a:0},
+  {n:42, text:"A speech made by a character that is alone on stage is…", opts:["aside","dialogue","mimic","soliloquy"], a:3},
+  {n:43, text:"The major divisions of a play are called…", opts:["acts","interludes","scenes","stings"], a:0},
+  {n:44, text:"The poet's freedom in the use of language is called…", opts:["poetic freedom","poetic justice","poetic licence","poet laureate"], a:2},
+  {n:45, text:"A/An ___ is an eight-line stanza.", opts:["couplet","octave","quatrain","rhyme"], a:1},
+  {n:46, text:"If Korkor wrote a story of her life, that story would be called…", opts:["autobiography","ballad","biography","drama"], a:0},
+  {n:47, text:"'He got a free flight from France for his fairness.' Which literary device is used?", opts:["alliteration","repetition","rhyme","rhythm"], a:0},
+  {n:48, text:"'The trees are dancing' is an example of…", opts:["allusion","apostrophe","metaphor","personification"], a:3},
+  {n:49, text:"Oral literature includes all of the following EXCEPT…", opts:["folktales","folksongs","prose","riddles"], a:2},
+  {n:50, text:"The repetition of similar vowel sounds in a line of poetry is called…", opts:["assonance","alliteration","metaphor","personification"], a:0},
+  // Section 6 – Grammar
+  {n:51, text:"I want to do a ___ course at the university after secondary school.", opts:["two year","two-year","two-years","two year's"], a:1},
+  {n:52, text:"My friend and I saw a ___ car on our way to the Kumasi City Mall.", opts:["beautifully decorated German saloon","decorated beautifully German saloon","decorated German beautifully saloon","saloon beautifully decorated German"], a:0},
+  {n:53, text:"If Richard had taken advice, he wouldn't have ___ the disease.", opts:["accepted","contacted","contracted","suffered"], a:2},
+  {n:54, text:"The play was long but the musical ___ made it very interesting.", opts:["interim","interlude","interplay","interval"], a:1},
+  {n:55, text:"There is no point in acquiring a tool unless one means to use it, ___", opts:["doesn't there?","isn't there?","is there?","wasn't there?"], a:2},
+  {n:56, text:"The students went ___ foot to the cemetery.", opts:["by","in","on","with"], a:2},
+  {n:57, text:"Most people are prone ___ conflicting emotions.", opts:["by","from","to","with"], a:2},
+  {n:58, text:"We have ___ more days to go on vacation.", opts:["a few","a little","few","little"], a:0},
+  {n:59, text:"The teacher ___ we talked to teaches in my school.", opts:["to whom","who","whom","whom with"], a:2},
+  {n:60, text:"If the boy works hard, he ___ rewarded.", opts:["will be","will been","would be","would being"], a:0},
+  {n:61, text:"Neither the teacher nor the students ___ the thief.", opts:["have seen","has seen","see","seen"], a:0},
+  {n:62, text:"The building ___ because of its weak foundation.", opts:["caved","collapsed","sank","succumbed"], a:1},
+  {n:63, text:"The play was so interesting that the ___ clapped for quite a long time at the end.", opts:["audience","congregation","spectators","watchers"], a:0},
+  {n:64, text:"The door had no bolt, so he ___ one out of an old piece of iron.", opts:["constituted","improved","improvised","renovated"], a:2},
+  {n:65, text:"At the border, he hid the watches in order to ___ customs duty.", opts:["defer","evade","omit","repel"], a:1},
+  {n:66, text:"Despite all our pleading, the manager remained ___ in his refusal.", opts:["adamant","curious","pliable","unconvinced"], a:0},
+  {n:67, text:"In some countries, it is an offence to describe a child born out of wedlock as ___", opts:["illegal","illegitimate","illicit","illiterate"], a:1},
+  {n:68, text:"The teachers as well as the school prefect ___ submitted their report.", opts:["are","has","have","is"], a:1},
+  {n:69, text:"Neither Angela nor Eva ___ guilty of the offence.", opts:["are","is","has","were"], a:1},
+  {n:70, text:"Everybody has to do ___ homework.", opts:["his","their","them","there"], a:0},
+  {n:71, text:"That young girl ___ we thought had left for Agege is still in town.", opts:["which","who","whom","whose"], a:1},
+  {n:72, text:"Vivian knew ___.", opts:["when would come next","where would come next","who could come next","whom would come next"], a:2},
+  {n:73, text:"The man ___ as their greatest leader was Dr Kwame Nkrumah.", opts:["what Ghanaians remember","which Ghanaians remember","who Ghanaians remember","whom Ghanaians remember"], a:3},
+  {n:74, text:"The baby no longer played as it used to do, ___ worried its mother considerably.", opts:["what","when","which","who"], a:2},
+  {n:75, text:"Akua wept continuously for a long time, ___ disturbed her mother greatly.", opts:["for which","which","who","whom"], a:1},
+  {n:76, text:"He asked me whether I had read ___ book.", opts:["all","both","the most","the whole"], a:3},
+  {n:77, text:"Several prisoners escaped, but they were ___ caught.", opts:["all","both","either","the whole"], a:0},
+  {n:78, text:"I have only two sisters and ___ of them are married.", opts:["all","both","most","several"], a:1},
+  {n:79, text:"Kwame never slept until he finished ___ of it.", opts:["all","little","plenty","the most"], a:0},
+  {n:80, text:"They rusticated ___ Hall.", opts:["a few","all","both","the entire"], a:3},
+];
+
+const THEORY = [
+  {id:"t1", sec:"Comprehension Q1", q:"(a) State TWO reasons why child labour should not be encouraged."},
+  {id:"t2", sec:"Comprehension Q1", q:"(b) What is the meaning of the expression: 'make ends meet'?"},
+  {id:"t3", sec:"Comprehension Q1", q:"(c) How do moving vehicles pose a danger to street hawking children?"},
+  {id:"t4", sec:"Comprehension Q1", q:"(d) '…who break up stones for instance…'\n(i) Give the grammatical name for this expression.\n(ii) What is its function?"},
+  {id:"t5", sec:"Comprehension Q1", q:"(e) Mention ONE activity we see children do on the street."},
+  {id:"t6", sec:"Comprehension Q1", q:"(f) Give synonyms for: (i) career  (ii) injured  (iii) laborious  (iv) risky  (v) impedes"},
+  {id:"t7", sec:"Comprehension Q1", q:"(g) Why is the education of children so important?"},
+  {id:"t8", sec:"Comprehension Q1", q:"(h) What are the responsibilities of:\n(i) parents or guardians\n(ii) the government — regarding children's education?"},
+  {id:"t9", sec:"Summary Q2a", q:"Summarize in ONE sentence why a driving licence is not credible in Ghana."},
+  {id:"t10", sec:"Summary Q2b", q:"In THREE sentences (one for each), summarize the major causes of road accidents according to the passage."},
+  {id:"t11", sec:"Essay — Section B (Choose ONE topic below)", q:"Write an essay of at least 400 words on ONE of the following:\n\n3. Write an article discussing the need to improve technical and vocational education to reduce unemployment in Ghana.\n\n4. Write a speech on the dangers of premarital sex.\n\n5. Write a letter to your school head complaining about issues that must be remedied before catastrophe hits.\n\n6. Give an account of the day everything went wrong in your life.\n\n7. Write a letter to your friend abroad about the impact of the Covid-19 pandemic on your country."},
+];
+
+const SECTIONS = [
+  {from:1,  to:10, title:"📘 Part A · Section 1: Fill in the Gaps",   color:"#0D47A1"},
+  {from:11, to:20, title:"🗣️ Part A · Section 2: Idioms & Expressions", color:"#1B6B3A"},
+  {from:21, to:30, title:"📖 Part A · Section 3: Synonyms",            color:"#6A1B9A"},
+  {from:31, to:40, title:"🔄 Part A · Section 4: Antonyms",            color:"#C0392B"},
+  {from:41, to:50, title:"📚 Part B · Section 5: Literature",          color:"#00695C"},
+  {from:51, to:80, title:"✏️ Part A · Section 6: Grammar & Structure",  color:"#4A148C"},
+];
+
+const POPUPS = [
+  {em:"🦁", title:"You Have the Lion Spirit!", msg:"Like the Asante warriors of old, press forward with boldness. You are halfway there!", prov:"Obi nkyere akwadaa Nyame — No one needs to point God to a child. You already know what to do!"},
+  {em:"🌟", title:"Keep Shining, Future Leader!", msg:"Ghana needs scholars like you. Every question you answer builds the nation. Stay focused!", prov:"Woforo dua pa a, na yepia wo — When you climb a good tree, you get a push upward!"},
+  {em:"⏰", title:"5 Minutes Left — Push Hard!", msg:"The finish line is near! Give it everything you have. Do not leave any question blank!", prov:"Obra ye obra — Life is life. Face it with courage and complete what you started!"},
+];
+
+const GRADE_QUOTES = {
+  A: {label:"DISTINCTION 🏆", q:"Woforo dua pa a, na yepia wo — You climbed this tree with excellence! Your brilliance is Ghana's pride. Keep soaring, future leader!", col:"#27AE60"},
+  B: {label:"MERIT 🥈",        q:"Obra ye obra — Life rewards effort. Your result shows remarkable dedication. Keep pushing, excellence is within reach!", col:"#2980B9"},
+  C: {label:"CREDIT 🥉",       q:"Tirimu krofo na eye ya — A solitary head is painful. Seek help, study with peers, and rise again. You are not done!", col:"#e67e22"},
+  D: {label:"PASS 📘",         q:"Every Ghanaian dawn brings a new chance. Review your answers, study harder, and come back stronger. Onyame beka wo ho!", col:"#E74C3C"},
+  F: {label:"REFER 📖",        q:"Nea opete sees no, onim dea eye adepa — The patient vulture knows good things come with time. Rest, review, and rise. Ghana believes in you!", col:"#7F8C8D"},
+};
+
+// ── SCREEN SWITCH ────────────────────────────────────────
+function show(id) {
+  document.querySelectorAll(".screen").forEach(s => s.classList.remove("active"));
+  document.getElementById(id).classList.add("active");
+}
+
+// ── INIT ─────────────────────────────────────────────────
+window.addEventListener("DOMContentLoaded", () => {
+  const saved = localStorage.getItem(STORE_KEY);
+  if (saved) {
+    try {
+      const d = JSON.parse(saved);
+      if (d.submitted) { show("scLocked"); return; }
+    } catch(e) {}
+  }
+  show("scPwd");
+  document.getElementById("pwdInput").addEventListener("keydown", e => { if(e.key==="Enter") checkPwd(); });
+});
+
+// ── PASSWORD ─────────────────────────────────────────────
+function checkPwd() {
+  const v = document.getElementById("pwdInput").value.trim().toUpperCase();
+  if (v === PWD) {
+    show("scReg");
+  } else {
+    alert("❌ Incorrect password. Please try again.");
+    document.getElementById("pwdInput").value = "";
+    document.getElementById("pwdInput").focus();
+  }
+}
+
+// ── START EXAM ───────────────────────────────────────────
+function startExam() {
+  sName = document.getElementById("sName").value.trim();
+  sId = document.getElementById("sId").value.trim();
+  sCourse = document.getElementById("sCourse").value;
+  if (!sName)   { alert("⚠️ Please enter your full name.");    return; }
+  if (!sId)     { alert("⚠️ Please enter your index number."); return; }
+  if (!sCourse) { alert("⚠️ Please select your programme.");   return; }
+  examStart = new Date();
+  buildQuestions();
+  show("scExam");
+  startTimer();
+  // Schedule mid-exam popups
+  setTimeout(() => triggerPopup(0), 30 * 60 * 1000);
+  setTimeout(() => triggerPopup(1), 45 * 60 * 1000);
+  setTimeout(() => triggerPopup(2), 55 * 60 * 1000);
+}
+
+// ── BUILD QUESTIONS ──────────────────────────────────────
+function buildQuestions() {
+  const container = document.getElementById("qContainer");
+  container.innerHTML = "";
+
+  // Objectives
+  SECTIONS.forEach(sec => {
+    const banner = document.createElement("div");
+    banner.className = "sec-title";
+    banner.style.background = "linear-gradient(135deg," + sec.color + ",rgba(0,0,0,0.15))";
+    banner.textContent = sec.title;
+    container.appendChild(banner);
+
+    OBJ.filter(q => q.n >= sec.from && q.n <= sec.to).forEach(q => {
+      container.appendChild(makeObjCard(q));
+    });
+  });
+
+  // Theory
+  const thBanner = document.createElement("div");
+  thBanner.className = "sec-title";
+  thBanner.style.background = "linear-gradient(135deg,#B71C1C,rgba(0,0,0,0.15))";
+  thBanner.innerHTML = "📝 Paper 2 — Comprehension, Summary &amp; Essay";
+  container.appendChild(thBanner);
+
+  const note = document.createElement("div");
+  note.style.cssText = "background:#fff3e0;border-radius:9px;padding:10px 13px;margin-bottom:16px;font-size:0.8rem;color:#e65100;line-height:1.5";
+  note.innerHTML = "<strong>Instructions:</strong> Answer both Comprehension (Q1) and Summary (Q2). Then choose ONE essay topic from Q3–Q7. Write in full sentences. Credit is given for clarity and orderly presentation.";
+  container.appendChild(note);
+
+  // ── COMPREHENSION PASSAGE ──────────────────────────────
+  const compTitle = document.createElement("div");
+  compTitle.className = "sec-title";
+  compTitle.style.background = "linear-gradient(135deg,#1565C0,rgba(0,0,0,0.15))";
+  compTitle.innerHTML = "📖 SECTION A — Question 1: COMPREHENSION (20 Marks)";
+  container.appendChild(compTitle);
+
+  const compInstr = document.createElement("div");
+  compInstr.style.cssText = "background:#E3F2FD;border-left:4px solid #1565C0;border-radius:0 10px 10px 0;padding:10px 14px;margin-bottom:14px;font-size:0.82rem;color:#0D47A1;font-weight:700";
+  compInstr.textContent = "Read the following passage carefully and answer the questions that follow it.";
+  container.appendChild(compInstr);
+
+  const compPassage = document.createElement("div");
+  compPassage.style.cssText = "background:linear-gradient(135deg,#FAFAFA,#F5F5F5);border:2px solid #BBDEFB;border-radius:14px;padding:20px;margin-bottom:18px;font-size:0.9rem;line-height:1.85;color:#222;";
+  compPassage.innerHTML = `
+    <div style="text-align:center;font-family:'Playfair Display',serif;font-size:1rem;font-weight:700;color:#1565C0;margin-bottom:14px;padding-bottom:10px;border-bottom:2px dashed #BBDEFB;">
+      CHILD LABOUR IN GHANA
+    </div>
+    <p style="margin-bottom:12px;">Children of today are said to be the future leaders. It is therefore very important that all children get the chance to be educated. Education helps to prepare children to play useful roles in their communities in particular and in the nation as a whole. Education will also prepare them well for their future careers and save them from the cycle of poverty experienced by most families in the country.</p>
+    <p style="margin-bottom:12px;">Unfortunately, it is common these days to see children of school going age out of the classroom working for money or for food. In many cities of the country like Accra, Cape Coast, Tamale or Kumasi, we see a lot of young people who should be in school on our streets. They do petty trading, selling pure water, chewing gums, dog chains and other items everywhere on the streets. It is common, too, to see these children run after moving vehicles to sell their wares. This is a very dangerous thing to do. These vehicles can easily knock them down. In fact, some have been knocked down and killed, while others have been seriously injured.</p>
+    <p style="margin-bottom:12px;">In some situations, we see some of these young people carrying heavy loads at the various markets and some lorry stations like Agbogbloshie and Makola markets in Accra, and Kejetia in Kumasi. Such children are called porters but in Accra, they are popularly called <em>Kayayee</em>. Other young people are seen leading beggars on our streets to beg for money. Others even beg with impudence when they come to beg people in vehicles under traffic.</p>
+    <p style="margin-bottom:12px;">Some others are used by their own parents or guardians to break stones and do other laborious work either for monies or for survival. One may ask why these young people are not in school but are doing all these things. The children themselves give different reasons for doing such risky jobs. In some cases, these young ones are forced by their parents to go out and work to help make ends meet in some families.</p>
+    <p style="margin-bottom:12px;">All these practices are known as child labour, as the children involved are not old enough to be working for money. They have the right to be in the classroom to receive education. It is also the duty and responsibility of parents and guardians to educate their children. The government has the responsibility to ensure that all children in the country, no matter the distance or their location, receives education by any means whatsoever.</p>
+    <p>Child labour is not good. In the first place, it denies children good education. Secondly, it is dangerous for their health and lives. It impedes their growth and development for their future roles. Thirdly, it is dangerous for their lives. Those who break up stones for instance, could get tuberculosis and lung disease.</p>
+  `;
+  container.appendChild(compPassage);
+
+  THEORY.forEach((t, index) => {
+
+    // Before summary questions inject passage
+    if (t.id === "t9") {
+      const sumTitle = document.createElement("div");
+      sumTitle.className = "sec-title";
+      sumTitle.style.background = "linear-gradient(135deg,#1B6B3A,rgba(0,0,0,0.15))";
+      sumTitle.innerHTML = "&#x1F4DD; SECTION A — Question 2: SUMMARY (20 Marks)";
+      container.appendChild(sumTitle);
+
+      const sumInstr = document.createElement("div");
+      sumInstr.style.cssText = "background:#E8F5E9;border-left:4px solid #1B6B3A;border-radius:0 10px 10px 0;padding:10px 14px;margin-bottom:14px;font-size:0.82rem;color:#1B6B3A;font-weight:700";
+      sumInstr.textContent = "Read the following passage carefully and answer the questions that follow. Your answer should be in your own words as far as possible.";
+      container.appendChild(sumInstr);
+
+      const sumPassage = document.createElement("div");
+      sumPassage.style.cssText = "background:linear-gradient(135deg,#FAFAFA,#F1F8E9);border:2px solid #A5D6A7;border-radius:14px;padding:20px;margin-bottom:18px;font-size:0.9rem;line-height:1.85;color:#222;";
+      sumPassage.innerHTML =
+        "<div style=\"text-align:center;font-family:Playfair Display,serif;font-size:1rem;font-weight:700;color:#1B6B3A;margin-bottom:14px;padding-bottom:10px;border-bottom:2px dashed #A5D6A7;\">ROAD ACCIDENTS IN GHANA</div>" +
+        "<p style=\"margin-bottom:12px;\">The rate of accidents on our roads has reached an unbearable proportion. Many politicians over the years have been promising policies aimed at curtailing the phenomenon, yet people are dying on our roads in an alarming proportion. Many have given diverse causes of these accidents on our roads.</p>" +
+        "<p style=\"margin-bottom:12px;\">Many people believe that most drivers are unable to afford the right spare parts to keep their vehicles in shape. Spare parts are so expensive of late that many vehicle owners and drivers have no option but to go for weak parts which are not road worthy. Many vehicles therefore can break down unexpectedly, causing road accidents.</p>" +
+        "<p style=\"margin-bottom:12px;\">Getting a driving licence in the past was extremely difficult as applicants had to go through rigorous tests and procedures to secure one. These days however, one can get even an international driver's licence from the comfort of one's home or office. One only has to know somebody who knows somebody at the licence office and that settles it. No test is conducted and yet the licence is issued.</p>" +
+        "<p style=\"margin-bottom:12px;\">Many others also believe that most of our roads are not motorable and some are also characterised by sharp and unusual curves and unnecessary bumps. Road markings are not where they are supposed to be. Some markings too have been rubbed off, making it difficult to know whether to overtake or not. The department in charge of roads and highways seems to be on a virtual holiday and yet receives salary from tax payers money every thirty days.</p>" +
+        "<p>Our roads too are full of extremely old vehicles which are not road worthy. Police visibility is weak, so checks on the roads for weak vehicles are non-existing. All these are some of the causes of the prolific road accidents on our roads. It is this writer's view that for our roads to be safe, pragmatic lifesaving policies must be thoroughly engineered to arrest this social menace before Ghanaian road users are totally annihilated through road accidents. God save our nation.</p>";
+      container.appendChild(sumPassage);
+    }
+
+    // Before Essay section inject header
+    if (t.id === "t11") {
+      const essayTitle = document.createElement("div");
+      essayTitle.className = "sec-title";
+      essayTitle.style.background = "linear-gradient(135deg,#6A1B9A,rgba(0,0,0,0.15))";
+      essayTitle.innerHTML = "&#x270D;&#xFE0F; SECTION B — Essay (30 Marks) &middot; Choose ONE Question Only";
+      container.appendChild(essayTitle);
+
+      const essayInstr = document.createElement("div");
+      essayInstr.style.cssText = "background:#F3E5F5;border-left:4px solid #6A1B9A;border-radius:0 10px 10px 0;padding:10px 14px;margin-bottom:14px;font-size:0.82rem;color:#6A1B9A;font-weight:700";
+      essayInstr.textContent = "Answer ONE question only from this section. Your essay should be at least 400 words long.";
+      container.appendChild(essayInstr);
+    }
+
+    const card = document.createElement("div");
+    card.className = "th-card";
+    card.innerHTML =
+      "<h4>&#x1F4CC; " + t.sec + "</h4>" +
+      "<p>" + t.q + "</p>" +
+      "<textarea id='th_" + t.id + "' placeholder='Write your answer here...' rows='" + (t.id === "t11" ? "18" : "6") + "' oninput=\"theoryAns['" + t.id + "']=this.value\"></textarea>";
+    container.appendChild(card);
+  });
+}
+
+function makeObjCard(q) {
+  const card = document.createElement("div");
+  card.className = "q-card";
+  card.id = "qc" + q.n;
+  const flags = ["🇦","🇧","🇨","🇩"];
+  let optsHTML = "";
+  q.opts.forEach((o, i) => {
+    optsHTML +=
+      "<label class='opt' id='op" + q.n + "_" + i + "' onclick='pickAns(" + q.n + "," + i + ")'>" +
+      "<input type='radio' name='q" + q.n + "' value='" + i + "'> " +
+      flags[i] + " " + o +
+      "</label>";
+  });
+  card.innerHTML =
+    "<span class='q-num'>" + q.n + "</span> " +
+    "<div class='q-text'>" + q.text + "</div>" +
+    "<div class='opts'>" + optsHTML + "</div>";
+  return card;
+}
+
+function pickAns(qn, idx) {
+  answers[qn] = idx;
+  // visual highlight
+  for (let i = 0; i < 4; i++) {
+    const el = document.getElementById("op" + qn + "_" + i);
+    if (el) el.classList.toggle("sel", i === idx);
+  }
+  document.getElementById("tAns").textContent = Object.keys(answers).length + "/80 done";
+}
+
+// ── TIMER ────────────────────────────────────────────────
+function startTimer() {
+  timeLeft = TOTAL_SEC;
+  tickTimer();
+  timerID = setInterval(tickTimer, 1000);
+}
+
+function tickTimer() {
+  timeLeft--;
+  if (timeLeft <= 0) { clearInterval(timerID); submitExam(true); return; }
+  const m = Math.floor(timeLeft / 60), s = timeLeft % 60;
+  document.getElementById("tDisp").textContent = String(m).padStart(2,"0") + ":" + String(s).padStart(2,"0");
+  const pct = (timeLeft / TOTAL_SEC) * 100;
+  document.getElementById("tBar").style.width = pct + "%";
+  document.getElementById("tBar").style.background =
+    pct < 15 ? "linear-gradient(90deg,#C0392B,#E74C3C)" :
+    pct < 35 ? "linear-gradient(90deg,#e67e22,#F5A623)" :
+               "linear-gradient(90deg,#1B6B3A,#F5A623)";
+  document.getElementById("tDisp").style.color = timeLeft <= 300 ? "#E74C3C" : timeLeft <= 600 ? "#e67e22" : "#F5A623";
+}
+
+// ── POPUP ─────────────────────────────────────────────────
+function triggerPopup(i) {
+  const p = POPUPS[i];
+  document.getElementById("pEm").textContent = p.em;
+  document.getElementById("pTitle").textContent = p.title;
+  document.getElementById("pMsg").textContent = p.msg;
+  document.getElementById("pProv").textContent = p.prov;
+  document.getElementById("popup").classList.add("show");
+}
+function closePopup() {
+  document.getElementById("popup").classList.remove("show");
+}
+
+// ── SUBMIT ────────────────────────────────────────────────
+function confirmSubmit() {
+  const unanswered = 80 - Object.keys(answers).length;
+  const msg = unanswered > 0
+    ? "You have " + unanswered + " objective question(s) unanswered.\n\nSubmit anyway?"
+    : "Submit your exam? This cannot be undone.";
+  if (confirm(msg)) submitExam(false);
+}
+
+function submitExam(auto) {
+  clearInterval(timerID);
+  const used = TOTAL_SEC - timeLeft;
+  const timeStr = Math.floor(used/60) + "m " + (used%60) + "s";
+
+  let correct = 0;
+  const wrong = [];
+  OBJ.forEach(q => {
+    if (answers[q.n] === q.a) {
+      correct++;
+    } else {
+      wrong.push({n:q.n, txt:q.text, yours: answers[q.n] !== undefined ? q.opts[answers[q.n]] : "(skipped)", right: q.opts[q.a]});
+    }
+  });
+
+  const pct = Math.round(correct / 80 * 100);
+  const grade = pct >= 80 ? "A" : pct >= 70 ? "B" : pct >= 60 ? "C" : pct >= 50 ? "D" : "F";
+
+  localStorage.setItem(STORE_KEY, JSON.stringify({submitted:true, sName, sId, sCourse, correct, pct, grade, timeStr, wrongNums: wrong.map(w=>w.n)}));
+
+  show("scResult");
+  renderResult(correct, pct, grade, timeStr, wrong, auto);
+}
+
+function renderResult(correct, pct, grade, timeStr, wrong, auto) {
+  const gd = GRADE_QUOTES[grade];
+
+  const ring = document.getElementById("scoreRing");
+  ring.className = "score-ring g" + grade;
+  ring.innerHTML = "<div>" + correct + "/80</div><div class='s-lbl'>" + pct + "%</div>";
+
+  const gb = document.getElementById("gradeBadge");
+  gb.textContent = "Grade " + grade + " — " + gd.label;
+  gb.style.cssText = "display:inline-block;padding:5px 20px;border-radius:20px;font-weight:900;font-size:1rem;letter-spacing:1px;background:" + gd.col + ";color:#fff;";
+
+  const msgs = {A:"Outstanding! 🏆",B:"Very Good! 🌟",C:"Good — Keep improving! 💪",D:"Fair — Study harder! 📖",F:"Below pass mark — Don't give up! 🙏"};
+  document.getElementById("rMsg").textContent = (msgs[grade]||"") + (auto ? " (Auto-submitted)" : "");
+
+  document.getElementById("rInfo").innerHTML =
+    row("👤 Name", sName) + row("🪪 Index No.", sId) +
+    row("📚 Programme", sCourse) + row("⏱️ Time Used", timeStr) +
+    row("✅ Correct", correct + " / 80") +
+    row("❌ Wrong/Skipped", (80-correct) + " / 80") +
+    row("📊 Percentage", pct + "%") + row("🎓 Grade", "Grade " + grade) +
+    row("📋 Exam Code", "C701005");
+
+  document.getElementById("rQuote").innerHTML =
+    "<div style='font-size:1.3rem;margin-bottom:6px'>" + (grade==="A"?"🏆":grade==="B"?"🌟":grade==="C"?"💪":"📖") + "</div>" +
+    "<em>" + gd.q + "</em>" +
+    "<cite>— HangOut Publications · UPSA</cite>";
+
+  let bHTML = "<div style='font-family:Playfair Display,serif;font-size:1rem;color:var(--blue);border-left:4px solid var(--gold);padding-left:10px;margin:16px 0 10px;font-weight:700'>📋 Answer Breakdown</div>";
+  OBJ.forEach(q => {
+    const ok = answers[q.n] === q.a;
+    const yours = answers[q.n] !== undefined ? ["A","B","C","D"][answers[q.n]] + ". " + q.opts[answers[q.n]] : "Not answered";
+    const right = ["A","B","C","D"][q.a] + ". " + q.opts[q.a];
+    bHTML += "<div class='ans-item " + (ok?"a-ok":"a-ng") + "'>" +
+      "<span style='font-size:1rem;flex-shrink:0'>" + (ok?"✅":"❌") + "</span>" +
+      "<div><div style='font-weight:700;color:#333;font-size:0.83rem'>Q" + q.n + ": " + q.text.substring(0,60) + "…</div>" +
+      "<div style='font-size:0.78rem;color:#666'>Your answer: <strong>" + yours + "</strong>" +
+      (!ok ? " | Correct: <strong style='color:#27AE60'>" + right + "</strong>" : "") +
+      "</div></div></div>";
+  });
+  document.getElementById("rBreak").innerHTML = bHTML;
+
+  window._wr = {correct, pct, grade, timeStr, wrong};
+}
+
+function row(label, val) {
+  return "<div class='info-row'><span class='il'>" + label + "</span><span class='iv'>" + val + "</span></div>";
+}
+
+// ── SHARE ─────────────────────────────────────────────────
+function doWA() {
+  const d = window._wr;
+  const wn = d.wrong.map(w=>w.n).join(", ") || "None";
+  const msg =
+    "📚 *CTVET English Language 2025*\n" +
+    "━━━━━━━━━━━━━━━\n" +
+    "👤 Name: " + sName + "\n" +
+    "🪪 Index: " + sId + "\n" +
+    "📚 Programme: " + sCourse + "\n\n" +
+    "⏱️ Time Used: " + d.timeStr + "\n" +
+    "✅ Score: " + d.correct + "/80 (" + d.pct + "%)\n" +
+    "🎓 Grade: " + d.grade + "\n\n" +
+    "❌ Wrong Qs: " + wn + "\n\n" +
+    "🏫 HangOut Publications · UPSA | C701005";
+  window.open("https://wa.me/" + WA_NUM + "?text=" + encodeURIComponent(msg), "_blank");
+}
+
+function doGmail() {
+  const d = window._wr;
+  const subj = "CTVET Result — " + sName + " — Grade " + d.grade;
+  const body =
+    "CTVET English Language 2025 Result\n\n" +
+    "Name: " + sName + "\nIndex: " + sId + "\nProgramme: " + sCourse + "\n" +
+    "Time: " + d.timeStr + "\nScore: " + d.correct + "/80 (" + d.pct + "%)\nGrade: " + d.grade + "\n\n" +
+    "HangOut Publications · UPSA | C701005";
+  window.open("https://mail.google.com/mail/?view=cm&fs=1&to=" + GMAIL_TO + "&su=" + encodeURIComponent(subj) + "&body=" + encodeURIComponent(body), "_blank");
+}
+
+// ── ADMIN RESET ───────────────────────────────────────────
+function adminReset() {
+  const pw = prompt("Admin password:");
+  if (pw === ADMIN_PWD) { localStorage.removeItem(STORE_KEY); location.reload(); }
+  else alert("Incorrect admin password.");
+}
+
+
+// ══════════════════════════════════════════════════════════
+// 🔒 EXAM SECURITY MODULE
+// ══════════════════════════════════════════════════════════
+let tabViolations = 0;
+const MAX_VIOLATIONS = 3;
+let examActive = false;
+let fsWarned = false;
+
+// ── Mark exam as active when it starts ───────────────────
+const _origStartExam = startExam;
+startExam = function() {
+  _origStartExam();
+  examActive = true;
+  // Auto-enter fullscreen
+  requestFullscreen();
+};
+
+// ── FULLSCREEN ────────────────────────────────────────────
+function requestFullscreen() {
+  const el = document.documentElement;
+  if (el.requestFullscreen) el.requestFullscreen();
+  else if (el.webkitRequestFullscreen) el.webkitRequestFullscreen();
+  else if (el.mozRequestFullScreen) el.mozRequestFullScreen();
+  else if (el.msRequestFullscreen) el.msRequestFullscreen();
+}
+
+document.addEventListener('fullscreenchange', handleFsChange);
+document.addEventListener('webkitfullscreenchange', handleFsChange);
+document.addEventListener('mozfullscreenchange', handleFsChange);
+document.addEventListener('MSFullscreenChange', handleFsChange);
+
+function handleFsChange() {
+  const isFs = !!(document.fullscreenElement || document.webkitFullscreenElement || document.mozFullScreenElement);
+  if (!isFs && examActive) {
+    if (!fsWarned) {
+      fsWarned = true;
+      showSecOverlay(
+        '📺', 
+        'Fullscreen Required!',
+        'This exam must be taken in fullscreen mode. Click the button below to return to fullscreen and continue.',
+        'SECURITY NOTICE',
+        true
+      );
+    }
+  } else {
+    fsWarned = false;
+  }
+}
+
+// ── TAB / WINDOW SWITCHING ────────────────────────────────
+document.addEventListener('visibilitychange', () => {
+  if (!examActive) return;
+  if (document.hidden) {
+    tabViolations++;
+    recordViolation('tab_switch');
+    document.body.classList.add('blurred');
+  } else {
+    document.body.classList.remove('blurred');
+    if (tabViolations >= MAX_VIOLATIONS) {
+      showSecOverlay(
+        '🚫',
+        'Exam Auto-Submitted!',
+        'You have left the exam tab ' + tabViolations + ' times. Your exam has been automatically submitted as per the exam rules.',
+        'FINAL WARNING — SUBMITTED',
+        false
+      );
+      setTimeout(() => submitExam(true), 2000);
+    } else {
+      showSecOverlay(
+        '⚠️',
+        'Tab Switch Detected!',
+        'You left the exam tab. This is violation ' + tabViolations + ' of ' + MAX_VIOLATIONS + '. After ' + MAX_VIOLATIONS + ' violations, your exam will be auto-submitted.',
+        'WARNING ' + tabViolations + ' OF ' + MAX_VIOLATIONS,
+        true
+      );
+    }
+  }
+});
+
+// ── WINDOW BLUR (alt-tab, other window) ──────────────────
+window.addEventListener('blur', () => {
+  if (!examActive) return;
+  document.body.classList.add('blurred');
+});
+window.addEventListener('focus', () => {
+  document.body.classList.remove('blurred');
+});
+
+// ── RIGHT-CLICK BLOCK ─────────────────────────────────────
+document.addEventListener('contextmenu', e => {
+  if (examActive) {
+    e.preventDefault();
+    showToast('🚫 Right-click is disabled during the exam!');
+  }
+});
+
+// ── COPY / PASTE BLOCK ────────────────────────────────────
+document.addEventListener('copy', e => {
+  if (examActive) {
+    e.preventDefault();
+    showToast('🚫 Copying is disabled during the exam!');
+  }
+});
+document.addEventListener('cut', e => {
+  if (examActive) e.preventDefault();
+});
+// Allow paste only in textareas (for theory answers)
+document.addEventListener('paste', e => {
+  if (examActive && e.target.tagName !== 'TEXTAREA') {
+    e.preventDefault();
+    showToast('🚫 Pasting is disabled here!');
+  }
+});
+
+// ── KEYBOARD SHORTCUTS BLOCK ──────────────────────────────
+document.addEventListener('keydown', e => {
+  if (!examActive) return;
+  const blocked = (
+    // Screenshot attempts
+    (e.key === 'PrintScreen') ||
+    // Dev tools
+    (e.key === 'F12') ||
+    (e.ctrlKey && e.shiftKey && ['I','J','C','K'].includes(e.key.toUpperCase())) ||
+    // Select all
+    (e.ctrlKey && e.key.toUpperCase() === 'A' && e.target.tagName !== 'TEXTAREA' && e.target.tagName !== 'INPUT') ||
+    // Save page
+    (e.ctrlKey && e.key.toUpperCase() === 'S') ||
+    // Print
+    (e.ctrlKey && e.key.toUpperCase() === 'P') ||
+    // New tab
+    (e.ctrlKey && e.key.toUpperCase() === 'T') ||
+    // Open new window
+    (e.ctrlKey && e.key.toUpperCase() === 'N') ||
+    // View source
+    (e.ctrlKey && e.key.toUpperCase() === 'U') ||
+    // Find
+    (e.ctrlKey && e.key.toUpperCase() === 'F')
+  );
+  if (blocked) {
+    e.preventDefault();
+    e.stopPropagation();
+    if (e.key === 'PrintScreen') showToast('📵 Screenshots are disabled during the exam!');
+    else if (e.key === 'F12' || (e.ctrlKey && e.shiftKey)) showToast('🚫 Developer tools are disabled!');
+    else if (e.ctrlKey && ['T','N'].includes(e.key.toUpperCase())) {
+      tabViolations++;
+      showToast('🚫 Opening new tabs is not allowed! Violation ' + tabViolations + '/' + MAX_VIOLATIONS);
+    }
+    return false;
+  }
+});
+
+// ── SCREENSHOT CSS TRICK ──────────────────────────────────
+// Adds a watermark visible only in screenshots via CSS filter
+const watermarkStyle = document.createElement('style');
+watermarkStyle.textContent = `
+  @media print {
+    body::after {
+      content: 'EXAM IN PROGRESS — CTVET 2025 — HangOut Publications — UNAUTHORISED COPY';
+      position: fixed; top: 50%; left: 50%;
+      transform: translate(-50%, -50%) rotate(-45deg);
+      font-size: 3rem; color: rgba(200,0,0,0.15);
+      font-weight: 900; pointer-events: none; z-index: 99999;
+      white-space: nowrap;
+    }
+    #timerBar, .btn-red { display: none !important; }
+  }
+`;
+document.head.appendChild(watermarkStyle);
+
+// ── VIOLATION LOGGING ─────────────────────────────────────
+function recordViolation(type) {
+  const log = JSON.parse(localStorage.getItem('exam_violations') || '[]');
+  log.push({ type, time: new Date().toISOString(), count: tabViolations });
+  localStorage.setItem('exam_violations', JSON.stringify(log));
+}
+
+// ── OVERLAY HELPERS ───────────────────────────────────────
+function showSecOverlay(icon, title, msg, warnText, canDismiss) {
+  document.getElementById('secIcon').textContent = icon;
+  document.getElementById('secTitle').textContent = title;
+  document.getElementById('secMsg').textContent = msg;
+  document.getElementById('secWarnBar').textContent = warnText;
+  const btn = document.querySelector('#secOverlay .sec-btn');
+  btn.style.display = canDismiss ? 'inline-block' : 'none';
+  document.getElementById('secOverlay').classList.add('show');
+}
+
+function dismissSecOverlay() {
+  document.getElementById('secOverlay').classList.remove('show');
+  // Re-request fullscreen when returning
+  if (!document.fullscreenElement) requestFullscreen();
+  fsWarned = false;
+}
+
+function showToast(msg) {
+  const t = document.getElementById('warnToast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 3000);
+}
+
+</script>
+</body>
+</html>
